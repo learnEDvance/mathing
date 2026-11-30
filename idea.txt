@@ -1,0 +1,15 @@
+# **MATHING — Game Concept**
+
+- **Genre:** TUI-based combination of fast typing, factory building, and idle gameplay.
+- **Number Stream:** Type a continuous sequence of natural numbers (`0123456789101112...`). Every correctly typed number earns one `1`.
+- **Currency:** `1` is the basic resource used throughout the game.
+- **Farming:** Plant `1`s in a mathematical farm to grow and harvest mathematical symbols and operators (`+`, `−`, `×`, `÷`, etc.).
+- **Crafting:** Combine numbers and harvested symbols to create mathematical expressions and produce new numbers.
+- **Mining:** Mine larger numbers to discover or obtain new numbers, mathematical properties, and operations.
+- **Market:** Fulfil orders by producing specific requested numbers.
+- **Upgrades:** Earn upgrades and lifelines by completing market orders.
+- **Advanced Mathematics:** Unlock exotic mathematical tools such as functions, graphs, and more advanced operations.
+- **Idle Progression:** Automate production and let the mathematical factory continue working without constant player input.
+- **Interface:** Entirely terminal-based (TUI), built using Python.
+
+**Core progression:** Type → Earn → Farm → Harvest → Craft → Mine → Trade → Upgrade → Repeat.
