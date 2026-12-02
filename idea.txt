@@ -1,15 +1,163 @@
-# **MATHING — Game Concept**
+# MATHING — Game Design Document
 
-- **Genre:** TUI-based combination of fast typing, factory building, and idle gameplay.
-- **Number Stream:** Type a continuous sequence of natural numbers (`0123456789101112...`). Every correctly typed number earns one `1`.
-- **Currency:** `1` is the basic resource used throughout the game.
-- **Farming:** Plant `1`s in a mathematical farm to grow and harvest mathematical symbols and operators (`+`, `−`, `×`, `÷`, etc.).
-- **Crafting:** Combine numbers and harvested symbols to create mathematical expressions and produce new numbers.
-- **Mining:** Mine larger numbers to discover or obtain new numbers, mathematical properties, and operations.
-- **Market:** Fulfil orders by producing specific requested numbers.
-- **Upgrades:** Earn upgrades and lifelines by completing market orders.
-- **Advanced Mathematics:** Unlock exotic mathematical tools such as functions, graphs, and more advanced operations.
-- **Idle Progression:** Automate production and let the mathematical factory continue working without constant player input.
-- **Interface:** Entirely terminal-based (TUI), built using Python.
+## 1. Overview
+- **Name:** MATHING
+- **Genre:** Fast typing + Factory + Idle game.
+- **Platform:** Terminal-based User Interface (TUI).
+- **Technology:** Python.
+- **Core Idea:** Build a mathematical production ecosystem by typing numbers, cultivating mathematical symbols, crafting expressions, mining numbers, and automating production.
 
-**Core progression:** Type → Earn → Farm → Harvest → Craft → Mine → Trade → Upgrade → Repeat.
+## 2. Number Stream — The Beginning
+- The player starts by typing a continuous sequence of natural numbers.
+- The sequence has no separators: `01234567891011121314151617181920...`
+- Every correctly typed number earns exactly one unit of `1`.
+- This is the player's initial and fundamental resource.
+
+## 3. Mathematical Resources
+- `1` is the basic resource used throughout the game.
+- Resources can be spent in mathematical formulas, operations, and equations to produce new numbers.
+- However, the player initially has no mathematical operators or symbols.
+- The player must first cultivate these symbols through the mathematical farm.
+
+## 4. Mathematical Farm
+- Plant units of `1` in the farm to cultivate mathematical symbols.
+- Mathematical expressions can develop from planted resources, such as `1 × 1` or `1 ^ 1`.
+- Harvest the resulting mathematical symbols and operators.
+- Examples of potential harvests include `+`, `−`, `×`, `÷`, powers, and roots.
+- Harvested symbols become resources that can be used in mathematical expressions.
+
+## 5. Crafting & Production
+- Combine available numbers and mathematical symbols to construct formulas, operations, and equations.
+- Use these expressions to produce new numbers.
+- New numbers expand the player's production possibilities.
+- Progressively develop more sophisticated mathematical production systems.
+
+## 6. Mining & Discovery
+- Larger numbers can be manipulated or mined to obtain new numbers.
+- Mining can also reveal or unlock new mathematical operations.
+- Mathematical properties and relationships can become part of the discovery system.
+- New discoveries expand the player's mathematical toolkit.
+
+## 7. Market
+- The market periodically requests specific numbers.
+- Players must construct mathematical expressions using their available numbers and operations to produce the requested quantities.
+- Completing orders rewards the player with:
+  - Upgrades.
+  - Lifelines.
+  - New mathematical capabilities.
+  - Exotic mathematical resources and tools.
+
+## 8. Mathematical Progression
+- Progressively unlock more advanced mathematical concepts and operations.
+- Potential unlocks include:
+  - Exponents and roots.
+  - Factorials and logarithms.
+  - Functions.
+  - Graphs.
+  - Matrices and vectors.
+  - Calculus and other advanced mathematical tools.
+- These unlocks expand the ways players can manipulate and produce numbers.
+
+## 9. Pet Computers
+Pet computers are purchasable automated workers that extract specific resources.
+
+- **Purchase:** Buy pet computers using available resources.
+- **Task Assignment:** Assign a computer a specific extraction task, such as obtaining a particular number or mathematical operator.
+- **Quantity:** Specify how many units of the requested resource it should extract.
+- **Crunching:** The computer continuously processes numbers to obtain the requested resources.
+- **Task Queue:** Queue multiple extraction tasks without restrictions on queuing.
+- **Automatic Progression:** Once a task is completed, the computer automatically starts the next queued task.
+- **Continuous Activity:** A pet computer must keep crunching and should not remain idle for extended periods.
+- **Rest Limit:** A computer can remain without an active task for a maximum of 4 hours.
+- **Death:** If it does not receive another task within the 4-hour rest allowance, it dies.
+- **Replacement:** Dead pet computers must be purchased again.
+- **Offline Operation:** Computers continue processing while the player is away.
+
+## 10. Factory & Idle Gameplay
+- Expand production through mathematical crafting and automation.
+- Use pet computers to automate resource extraction.
+- Manage multiple computers and their task queues.
+- Balance resource consumption, production, and automation.
+- Allow the factory to continue operating while the player is away.
+- Keep automated systems supplied with tasks to prevent pet computer deaths.
+
+## 11. Core Gameplay Loop
+
+1. **Type:** Enter the continuous number stream.
+2. **Earn:** Obtain units of `1`.
+3. **Farm:** Plant `1`s to cultivate mathematical symbols.
+4. **Harvest:** Collect mathematical operators.
+5. **Craft:** Combine numbers and symbols to produce new numbers.
+6. **Mine:** Manipulate larger numbers to discover new numbers and operations.
+7. **Trade:** Fulfil market orders.
+8. **Upgrade:** Purchase improvements, lifelines, and advanced mathematical capabilities.
+9. **Automate:** Buy and manage pet computers to handle extraction.
+10. **Expand:** Develop increasingly sophisticated mathematical production systems.
+
+## 12. Interface & Implementation
+- Entirely terminal-based.
+- Built using Python.
+- Combines real-time typing interaction, resource management, production systems, and idle progression.
+- The interface should communicate the state of the player's mathematical ecosystem through a TUI.
+
+---
+
+**Core Philosophy:** Mathematics is not just something the player solves. It is the resource system, the technology, the production machinery, and the progression system of MATHING.
+
+## 12. The Number Economy
+
+- **Single Raw Material:** The number stream is the player's only initial source of resources. Every correctly typed number awards exactly one unit of `1`.
+- **Resource Dependency:** All other numbers, mathematical symbols, and operations must be grown, produced, extracted, or unlocked through the player's mathematical infrastructure.
+- **Progressive Development:** The player gradually develops the ability to produce increasingly complex mathematical resources from their initial supply of `1`s.
+
+## 13. Number Farming
+
+- **Planting:** Use units of `1` as seeds in a mathematical farm.
+- **Growth:** Cultivate these seeds to produce other numbers.
+- **Harvesting:** Collect matured numbers and add them to the resource inventory.
+- **Expansion:** Use upgrades and new capabilities to improve and expand number cultivation.
+- **Resource Flow:** Harvested numbers can be supplied to factories and pet computers for further processing.
+
+## 14. Mathematical Factories
+
+- **Construction:** Build factories using acquired numbers, mathematical operators, and other mathematical resources.
+- **Raw Inputs:** Supply factories with harvested or previously produced numbers.
+- **Equation-Based Production:** Assign mathematical expressions or equations to factories. Inputs are processed through these expressions to produce new numbers.
+- **Function-Based Production:** Unlock functions and use them as production systems that accept inputs and generate corresponding outputs.
+- **Factory Chaining:** Connect multiple factories so that the output of one becomes the input of another.
+- **Complex Production:** Build increasingly sophisticated mathematical production networks using acquired operations and functions.
+
+## 15. Pet Computers — Resource Extraction
+
+- **Purchase:** Buy pet computers using available resources.
+- **Task Assignment:** Assign computers specific extraction targets, such as particular numbers or mathematical operators.
+- **Input Supply:** Feed harvested or factory-produced numbers into computers for processing.
+- **Crunching:** Computers process their numerical inputs to extract the requested resources.
+- **Quantity:** Specify the required quantity for each extraction task.
+- **Task Queue:** Queue multiple extraction tasks. Computers automatically proceed to the next queued task.
+- **Continuous Activity:** Computers must remain occupied with extraction tasks.
+- **Rest Limit:** Computers can remain without an active task for a maximum of 4 hours.
+- **Death:** If a computer receives no task within its 4-hour rest allowance, it dies.
+- **Replacement:** Dead computers must be purchased again.
+- **Offline Progression:** Computers continue crunching while the player is away.
+
+## 16. Market — Advanced Contracts
+
+- **Number Orders:** Initially, the market requests specific numerical outputs.
+- **Expression Orders:** Progressively introduce requests for mathematical expressions and equations.
+- **Function Orders:** Unlock contracts requiring specific functions.
+- **Graph Orders:** Eventually introduce requests for mathematical objects such as lines, curves, and graphs.
+- **Rewards:** Fulfil contracts to obtain upgrades, lifelines, new operations, and exotic mathematical capabilities.
+- **Progression:** Market demands grow increasingly sophisticated as the player's mathematical infrastructure develops.
+
+## 17. Expanded Core Gameplay Loop
+
+1. Type the continuous number stream to earn `1`s.
+2. Plant `1`s in the mathematical farm.
+3. Grow and harvest other numbers.
+4. Supply harvested numbers to mathematical factories.
+5. Process numbers through equations and functions to produce new numbers.
+6. Feed numbers into pet computers to extract specific numbers and operators.
+7. Use newly acquired resources to expand factories and extraction systems.
+8. Fulfil increasingly sophisticated market contracts.
+9. Unlock advanced mathematical capabilities and expand the entire production ecosystem.
