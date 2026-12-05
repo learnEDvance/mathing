@@ -1,14 +1,16 @@
-from pynput import keyboard
+import msvcrt
 
 seq=''
 totype=[]
 i=0
+print("Type here->")
 while True:
-    totype=list(str(i))
+    totype=str(i)
     typed=0
     while typed<len(totype):
-        if keyboard.Key.char==totype[typed]:
-                print('/r'.join(totype[0:typed],'_',end=''))
+        pressed=msvcrt.getch().decode()
+        if pressed==totype[typed]:
                 typed+=1
+                print('\r'+(totype[0:typed])+'_'*(len(totype)-typed),end='')
     print()
     i+=1
