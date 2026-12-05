@@ -1,0 +1,241 @@
+# MATHING
+## Game Design Document
+
+**Genre:** Typing + Factory + Idle / Incremental  
+**Platform:** Terminal-based game (TUI)  
+**Language:** Python
+
+---
+
+## 1. Core Concept
+
+MATHING is a mathematical industrialisation game in which mathematics is the foundation of the entire economy.
+
+The player builds an industrial system powered by mathematical operations. Numbers are resources, operators are consumable materials, equations are factories, and computers automate mathematical processing.
+
+The player starts with a simple typing-based number production system and gradually develops a complex network of interconnected mathematical industries.
+
+**Core philosophy:** Mathematics isn't just something the player solves. It is the resource system, production machinery, and progression system.
+
+---
+
+## 2. Number Production — The Typer
+
+The Typer is the primary source of numbers.
+
+The player is presented with a continuous sequence of natural numbers:
+
+`01234567891011121314151617181920...`
+
+The player must type the sequence correctly.
+
+### 2.1 Production
+
+Every correctly typed character triggers one number production attempt.
+
+The production system selects one number from the Chance Pool and adds it to the player's inventory.
+
+### 2.2 The Chance Pool
+
+Successfully completing a number in the sequence adds that number to the Chance Pool.
+
+The Chance Pool determines which numbers can be produced by the Typer. It does **not** determine which numbers can be used in factories.
+
+Any number can be used in a factory, regardless of whether it has been typed or appears in the Chance Pool.
+
+### 2.3 Probability Distribution
+
+Each number has a probability weight determined by:
+
+\[
+w(n)=\frac{1}{n^s}
+\]
+
+For the initial version:
+
+\[
+s=3
+\]
+
+The actual probability of producing a particular number is its weight divided by the sum of all weights in the Chance Pool.
+
+\[
+P(n)=\frac{1/n^3}{\sum_{k\in S}1/k^3}
+\]
+
+Where:
+- \(n\) is the number being considered.
+- \(S\) is the set of numbers in the Chance Pool.
+- \(P(n)\) is the probability of producing that number.
+
+This makes smaller numbers significantly more common than larger numbers.
+
+The value of \(s\) is initially fixed at 3. Whether it can be upgraded later is undecided.
+
+---
+
+## 3. Operators and Computers
+
+Computers are responsible for producing mathematical operators.
+
+Unlike numbers, which are generated through typing, operators are obtained through computer-based processing.
+
+### 3.1 Pet Computers
+
+Pet Computers are automated workers that process numbers and return mathematical operators.
+
+The player can:
+- Purchase computers.
+- Supply them with numbers.
+- Assign specific extraction targets.
+- Specify how many operators to extract.
+- Queue multiple tasks.
+
+Computers automatically proceed to the next task in their queue.
+
+They can continue working while the player is away.
+
+### 3.2 Operator Resources
+
+Mathematical operators are consumable resources.
+
+Every time an operator is used during the execution of an equation, the corresponding operator resource is consumed.
+
+For example, executing an equation involving addition requires addition resources.
+
+Equations themselves are permanent blueprints. Their execution consumes the resources required for their operations.
+
+The exact resource-cost calculation is still under development.
+
+---
+
+## 4. Factories — Equations
+
+Factories are mathematical equations.
+
+Each factory takes inputs, performs mathematical operations, and produces an output.
+
+For example:
+
+\[
+3+2=5
+\]
+
+The factory accepts 3 and 2 as inputs and produces 5.
+
+### 4.1 Factory Structure
+
+- **Input vessels:** Hold the numbers supplied to the equation.
+- **Equation:** Defines the mathematical operation.
+- **Output:** Stores the result of the computation.
+
+Factories can be connected to other factories, allowing the output of one equation to become the input of another.
+
+### 4.2 Factory Networks
+
+All factories are represented on a graph.
+
+Lines connect factories and represent the flow of resources between them.
+
+This allows the player to construct complex production networks in which multiple equations work together.
+
+### 4.3 Execution
+
+Factories execute their equations and consume the required mathematical resources.
+
+The equation remains available as a permanent blueprint after execution.
+
+The precise execution costs, scheduling, and automation rules are still undecided.
+
+---
+
+## 5. Mining and Mathematical Discovery
+
+Mining is intended to provide another way of interacting with numbers and mathematical properties.
+
+It involves manipulating or examining numbers to discover new mathematical relationships, resources, or capabilities.
+
+Its exact role in the economy is not yet finalised.
+
+---
+
+## 6. The Market
+
+The Market provides orders that the player can fulfil in exchange for rewards.
+
+Orders may request:
+- Specific numbers.
+- Mathematical expressions.
+- Functions.
+- Graphs.
+- Other mathematical constructions.
+
+Rewards may include:
+- Upgrades.
+- New capabilities.
+- Computers.
+- Special resources.
+- Other progression-related benefits.
+
+The Market provides objectives and incentives for expanding the player's mathematical industry.
+
+---
+
+## 7. Typing Synchronisation
+
+Typing is also intended to serve as the synchronisation mechanism for the player's industrial system.
+
+The player's typing activity represents the heartbeat of the empire.
+
+The exact relationship between typing and factory execution, computer activity, and overall production speed remains undecided.
+
+---
+
+## 8. Mathematical Progression
+
+As the player develops their industry, they gain access to increasingly advanced mathematical concepts.
+
+Potential progression includes:
+
+- Basic arithmetic.
+- Exponents and roots.
+- Factorials.
+- Logarithms.
+- Functions.
+- Graphs.
+- Matrices.
+- Vectors.
+- Calculus.
+
+These concepts can introduce new operators, factory capabilities, and production possibilities.
+
+---
+
+## 9. Core Systems Summary
+
+| System | Primary responsibility |
+|---|---|
+| Typer | Produces numbers |
+| Chance Pool | Determines which numbers the Typer can produce |
+| Computers | Process numbers to obtain operators |
+| Operators | Consumable resources used in computations |
+| Factories | Execute mathematical equations |
+| Factory Networks | Connect equations into production chains |
+| Mining | Mathematical exploration and discovery |
+| Market | Provides objectives and rewards |
+
+---
+
+## 10. Open Design Problems
+
+The following mechanics still require design decisions:
+
+1. **Number economy:** How should number supply and consumption be balanced?
+2. **Operator economy:** How should computers obtain different operators, and what limits their production?
+3. **Equation execution costs:** How should the game calculate the consumption of numbers and operators?
+4. **Typing synchronisation:** How exactly does typing influence the rest of the empire?
+5. **Mining:** What distinct economic purpose does mining serve?
+6. **Scarcity:** How can the game create meaningful resource limitations without making progression frustrating?
+7. **Progression:** How should advanced mathematical concepts change the player's industrial capabilities?
+
+The goal is to make every system have a distinct purpose while contributing to one interconnected mathematical economy.
